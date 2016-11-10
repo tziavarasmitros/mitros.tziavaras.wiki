@@ -1,0 +1,1 @@
+![mitros1973](https://photos.google.com/share/AF1QipP61TBp_D7QjpcuJQsfBgcVSwKDvOizaFFvwTc7WDwJ9nJDchxwwytUgZJXj0WJ8A?key=MGF3U0R3VEtPVnBUMTFhbWE3WjM5Z0pzcl82TnNR)
