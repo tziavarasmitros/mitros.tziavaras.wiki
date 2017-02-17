@@ -1,4 +1,4 @@
-Welcome to the 1973mitros wiki!
+Welcome to the mitros1973 wiki!
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
 <html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
@@ -7,7 +7,7 @@ Welcome to the 1973mitros wiki!
     <b:include data='blog' name='all-head-content'/>
     <title><data:blog.pageTitle/></title>
 
-    <b:skin><![CDATA[/*
+    <b:skin><![CDATA[/*https://cloud.githubusercontent.com/assets/13299130/23049121/085dd58a-f4b2-11e6-9079-f92715ba0854.GIF
 -----------------------------------------------
 Blogger Template Style
 Name:     Awesome Inc.
